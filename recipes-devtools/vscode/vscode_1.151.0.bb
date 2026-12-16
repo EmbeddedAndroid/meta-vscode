@@ -33,16 +33,16 @@ VSCODE_ARCH ?= "${@get_vscode_arch(d)}"
 # the version means re-resolving these via
 # `curl -sLI https://update.code.visualstudio.com/latest/linux-$arch/stable`
 # and copying the timestamp out of the Location header.
-GIT_SHA = "07f806f999227108933c2e30515b26eecc1fda74"
-TIMESTAMP-arm64 = "1790759311"
-TIMESTAMP-armhf = "1790759300"
-TIMESTAMP-x64   = "1790759436"
+GIT_SHA = "b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97"
+TIMESTAMP-arm64 = "1797317844"
+TIMESTAMP-armhf = "1796795737"
+TIMESTAMP-x64   = "1797317908"
 
 SRC_URI = "https://vscode.download.prss.microsoft.com/dbazure/download/stable/${GIT_SHA}/code-stable-${VSCODE_ARCH}-${TIMESTAMP-${VSCODE_ARCH}}.tar.gz;name=vscode-${VSCODE_ARCH}"
 
-SRC_URI[vscode-x64.sha256sum]   = "d32031e9e213d59532af3cf32fcb8b357a1cdd10417967b4f5b5ba30436dc0dc"
-SRC_URI[vscode-arm64.sha256sum] = "9609a7655c4bc2a101b343ff22aa91f6678b46d9565b914c0608bd7f2e577fa6"
-SRC_URI[vscode-armhf.sha256sum] = "181edbf015e73331f0006d8de02872a5eb7490f54a3832cf699c4b2a702a26dc"
+SRC_URI[vscode-x64.sha256sum]   = "ce460d23c1e556c9f14030c19fbd056ca0224f1028c05b8833fcd9933472eac2"
+SRC_URI[vscode-arm64.sha256sum] = "e41f406aa7294882294dc1a91f2e52fb0882e56f632a12e8c5c64fe00ee8cfda"
+SRC_URI[vscode-armhf.sha256sum] = "24488300be1b0057a1c631a73991e0daadf2a872ae77f5e4dd1da124fccfeb65"
 
 # Styhead+ introduced UNPACKDIR as the directory do_unpack writes to,
 # distinct from WORKDIR which is reserved for build artefacts. We have
